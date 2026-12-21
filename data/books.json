@@ -1,0 +1,83 @@
+[
+  {
+    "name": "Иван",
+    "surname": "Петров",
+    "phone": "+7-900-111-22-33",
+    "subscribed": true,
+    "favoriteBooks": [
+      {
+        "name": "1984",
+        "author": "George Orwell",
+        "publishingYear": 1949,
+        "isbn": "978-0-452-28423-4",
+        "publisher": "Signet Classics"
+      },
+      {
+        "name": "Clean Code",
+        "author": "Robert C. Martin",
+        "publishingYear": 2008,
+        "isbn": "978-0-132-35088-4",
+        "publisher": "Prentice Hall"
+      }
+    ]
+  },
+  {
+    "name": "Анна",
+    "surname": "Смирнова",
+    "phone": "+7-900-222-33-44",
+    "subscribed": true,
+    "favoriteBooks": [
+      {
+        "name": "Pride and Prejudice",
+        "author": "Jane Austen",
+        "publishingYear": 1996,
+        "isbn": "978-0-141-43951-8",
+        "publisher": "Penguin Classics"
+      },
+      {
+        "name": "1984",
+        "author": "George Orwell",
+        "publishingYear": 1949,
+        "isbn": "978-0-452-28423-4",
+        "publisher": "Signet Classics"
+      }
+    ]
+  },
+  {
+    "name": "Дмитрий",
+    "surname": "Волков",
+    "phone": "+7-900-333-44-55",
+    "subscribed": false,
+    "favoriteBooks": [
+      {
+        "name": "Преступление и наказание",
+        "author": "Ф. М. Достоевский",
+        "publishingYear": 1998,
+        "isbn": "978-5-17-090001-1",
+        "publisher": "АСТ"
+      }
+    ]
+  },
+  {
+    "name": "Елена",
+    "surname": "Соколова",
+    "phone": "+7-900-444-55-66",
+    "subscribed": true,
+    "favoriteBooks": [
+      {
+        "name": "Effective Java",
+        "author": "Joshua Bloch",
+        "publishingYear": 2018,
+        "isbn": "978-0-134-68599-1",
+        "publisher": "Addison-Wesley"
+      },
+      {
+        "name": "Fahrenheit 451",
+        "author": "Ray Bradbury",
+        "publishingYear": 1953,
+        "isbn": "978-1-451-67331-9",
+        "publisher": "Simon & Schuster"
+      }
+    ]
+  }
+]
